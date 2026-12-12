@@ -1,0 +1,17 @@
+/outputs/
+/work/nav3/cache/
+/work/nav3/light/
+/work/nav3/migration/
+__pycache__/
+*.py[cod]
+*.blend[0-9]*
+*.exr
+*.log
+*.mp4
+!work/nav3/side_source.mp4
+*.m4a
+*.mov
+*.gif
+*.zip
+/work/score4/*.wav
+.env
