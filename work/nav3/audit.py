@@ -76,6 +76,8 @@ def main():
     check_timeline(review)
     strips = list(review.sequence_editor.strips)
     if source:
+        paths = bpy.utils.blend_paths(absolute=False, packed=False)
+        require(all(p.startswith('//') and Path(bpy.path.abspath(p)).is_file() for p in paths), 'Invalid project path')
         require(len(strips)==2 and {s.channel for s in strips}=={1,2}, 'Audio strips')
         for s in strips:
             require(s.type=='SOUND' and not s.mute and s.frame_final_start==1 and
